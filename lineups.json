@@ -52,7 +52,7 @@
   "mirage": [
     {
       "id": "mirage-window-smoke-pos1",
-      "title": "Mirage Insta Window Smoke 1",
+      "title": "Insta Window Smoke 1",
       "side": "T",
       "nadeType": "Smoke",
       "description": "W + Jumpthrow",
@@ -65,7 +65,7 @@
     },
     {
       "id": "mirage-window-smoke-pos2",
-      "title": "Mirage Insta Window Smoke 2",
+      "title": "Insta Window Smoke 2",
       "side": "T",
       "nadeType": "Smoke",
       "description": "W + Jumpthrow",
@@ -78,7 +78,7 @@
     },
     {
       "id": "mirage-window-smoke-pos3",
-      "title": "Mirage Insta Window Smoke 3",
+      "title": "Insta Window Smoke 3",
       "side": "T",
       "nadeType": "Smoke",
       "description": "W + Jumpthrow",
@@ -91,7 +91,7 @@
     },
     {
       "id": "mirage-window-smoke-pos4",
-      "title": "Mirage Insta Window Smoke 4",
+      "title": "Insta Window Smoke 4",
       "side": "T",
       "nadeType": "Smoke",
       "description": "W + Jumpthrow",
@@ -104,7 +104,7 @@
     },
     {
       "id": "mirage-window-smoke-pos5",
-      "title": "Mirage Insta Window Smoke 5",
+      "title": "Insta Window Smoke 5",
       "side": "T",
       "nadeType": "Smoke",
       "description": "W + Jumpthrow",
@@ -117,7 +117,7 @@
     },
     {
       "id": "mirage-cross-smokes",
-      "title": "Mirage Cross Smokes",
+      "title": "Cross Smokes",
       "side": "T",
       "nadeType": "Smoke",
       "description": "Jumpthrow",
@@ -249,7 +249,7 @@
   "inferno": [
     {
       "id": "inferno",
-      "title": "",
+      "title": "B CT Smoke",
       "side": "T",
       "nadeType": "Smoke",
       "description": "",
@@ -290,6 +290,71 @@
       "nadeType": "Smoke",
       "description": "W + Jumpthrow",
       "image": "cache/shared/thumb.jpg"
+    },
+    {
+      "id": "cache-window-smoke-pos1",
+      "title": "Insta Z Smoke 1",
+      "side": "T",
+      "nadeType": "Smoke",
+      "description": "W + Jumpthrow",
+      "image": "cache/shared/thumb.jpg",
+      "video": "cache/insta-z-smoke-1/clip.mp4",
+      "detailImages": [
+        "cache/insta-z-smoke-1/crosshair.jpg",
+        "cache/shared/insta-smoke-landing.jpg"
+      ]
+    },
+    {
+      "id": "cache-window-smoke-pos2",
+      "title": "Insta Z Smoke 2",
+      "side": "T",
+      "nadeType": "Smoke",
+      "description": "W + Jumpthrow",
+      "image": "cache/shared/thumb.jpg",
+      "video": "cache/insta-z-smoke-2/clip.mp4",
+      "detailImages": [
+        "cache/insta-z-smoke-2/crosshair.jpg",
+        "cache/shared/insta-smoke-landing.jpg"
+      ]
+    },
+    {
+      "id": "cache-window-smoke-pos3",
+      "title": "Insta Z Smoke 3",
+      "side": "T",
+      "nadeType": "Smoke",
+      "description": "W + Jumpthrow",
+      "image": "cache/shared/thumb.jpg",
+      "video": "cache/insta-z-smoke-3/clip.mp4",
+      "detailImages": [
+        "cache/insta-z-smoke-3/crosshair.jpg",
+        "cache/shared/insta-smoke-landing.jpg"
+      ]
+    },
+    {
+      "id": "cache-window-smoke-pos4",
+      "title": "Insta Z Smoke 4",
+      "side": "T",
+      "nadeType": "Smoke",
+      "description": "W + Jumpthrow",
+      "image": "cache/shared/thumb.jpg",
+      "video": "cache/insta-z-smoke-4/clip.mp4",
+      "detailImages": [
+        "cache/insta-z-smoke-4/crosshair.jpg",
+        "cache/shared/insta-smoke-landing.jpg"
+      ]
+    },
+    {
+      "id": "cache-window-smoke-pos5",
+      "title": "Insta Z Smoke 5",
+      "side": "T",
+      "nadeType": "Smoke",
+      "description": "W + Jumpthrow",
+      "image": "cache/shared/thumb.jpg",
+      "video": "cache/insta-z-smoke-5/clip.mp4",
+      "detailImages": [
+        "cache/insta-z-smoke-5/crosshair.jpg",
+        "cache/shared/insta-smoke-landing.jpg"
+      ]
     },
     {
       "id": "cache",
