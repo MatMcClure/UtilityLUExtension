@@ -1,4 +1,4 @@
-const MEDIA_BASE = "";
+const MEDIA_BASE = "https://pub-156a980147924e48b583cf785ef4142f.r2.dev"; // your R2 public URL
 const mediaUrl = (p) => `${MEDIA_BASE}/${p}`;
 
 const MAP_IMAGES = {
@@ -20,10 +20,9 @@ const MAP_NAMES = {
 const esc = (s = "") =>
   s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-// Use the lineup's R2 image if it has one, otherwise the map image
+// Use the lineup's R2 image if it has one. If not use map image
 const thumb = (l) => (l.image ? mediaUrl(l.image) : MAP_IMAGES[l.mapId]);
 
-// If an image fails to load (e.g. not uploaded to R2 yet), swap in the map image
 function attachImageFallbacks(container) {
   container.querySelectorAll("img[data-map]").forEach((img) => {
     img.addEventListener(
@@ -156,10 +155,10 @@ async function openZoom(src) {
       target: { tabId: tab.id },
       args: [src],
       func: (imgSrc) => {
-        document.getElementById("cs2-lineup-lightbox")?.remove();
+        document.getElementById("cs2-lightbox")?.remove();
 
         const overlay = document.createElement("div");
-        overlay.id = "cs2-lineup-lightbox";
+        overlay.id = "cs2-lightbox";
         overlay.style.cssText =
           "position:fixed;inset:0;z-index:2147483647;display:flex;" +
           "align-items:center;justify-content:center;background:rgba(0,0,0,0.6);cursor:zoom-out;";
@@ -167,11 +166,11 @@ async function openZoom(src) {
         const img = document.createElement("img");
         img.src = imgSrc;
         img.style.cssText =
-          "max-width:50vw;max-height:50vh;border-radius:10px;" +
+          "max-width:80vw;max-height:80vh;border-radius:10px;" +
           "box-shadow:0 10px 40px rgba(0,0,0,0.6);";
         overlay.appendChild(img);
 
-        // click anywhere (image or backdrop) closes it
+        // click anywhere to close image or video
         overlay.addEventListener("click", () => overlay.remove());
         document.body.appendChild(overlay);
       },
@@ -183,7 +182,7 @@ async function openZoom(src) {
   }
 }
 
-// Pops the video out onto the web page, where the fullscreen button works
+// Pops the video out onto the web page
 async function openVideoOnPage(src) {
   try {
     const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
@@ -194,17 +193,17 @@ async function openVideoOnPage(src) {
       target: { tabId: tab.id },
       args: [src],
       func: (videoSrc) => {
-        document.getElementById("cs2-video-lightbox")?.remove();
+        document.getElementById("cs2-lightbox")?.remove();
 
         const overlay = document.createElement("div");
-        overlay.id = "cs2-video-lightbox";
+        overlay.id = "cs2-lightbox";
         overlay.style.cssText =
           "position:fixed;inset:0;z-index:2147483647;display:flex;" +
           "align-items:center;justify-content:center;background:rgba(0,0,0,0.8);";
 
         const video = document.createElement("video");
         video.src = videoSrc;
-        video.controls = true; // fullscreen works here: the click happens on the page
+        video.controls = true; 
         video.autoplay = true;
         video.loop = true;
         video.style.cssText = "max-width:80vw;max-height:80vh;border-radius:10px;";
@@ -231,7 +230,7 @@ async function openVideoOnPage(src) {
   }
 }
 
-// Esc: close the page image/video first, then the popup on the next press
+// Esc: close the page image or video first before popup
 document.addEventListener(
   "keydown",
   async (e) => {
@@ -243,8 +242,8 @@ document.addEventListener(
       const [{ result }] = await chrome.scripting.executeScript({
         target: { tabId: tab.id },
         func: () => {
-          const el =
-            document.getElementById("cs2-lineup-lightbox") ||
+          const el = 
+            document.getElementById("cs2-lightbox");
             document.getElementById("cs2-video-lightbox");
           if (!el) return false;
           el.remove();
@@ -263,7 +262,7 @@ document.addEventListener(
   true
 );
 
-// Fallback for pages that can't be injected into (new tab, chrome://, etc.)
+// Fallback for pages that can't be injected into
 function openZoomInPopup(src) {
   document.querySelector(".zoom-overlay")?.remove();
 
