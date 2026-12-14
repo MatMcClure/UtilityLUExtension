@@ -132,7 +132,7 @@
   ],
   "nuke": [
     {
-      "id": "nuke",
+      "id": "nuke-cross-smokes",
       "title": "Cross Smokes",
       "side": "T",
       "nadeType": "Smoke",
@@ -248,7 +248,7 @@
   ],
   "inferno": [
     {
-      "id": "inferno",
+      "id": "inferno-b-ct-smoke",
       "title": "B CT Smoke",
       "side": "T",
       "nadeType": "Smoke",
@@ -258,7 +258,7 @@
   ],
   "anubis": [
     {
-      "id": "anubis",
+      "id": "anubis-e-box-smoke",
       "title": "E Box Smoke",
       "side": "T",
       "nadeType": "Smoke",
@@ -266,7 +266,7 @@
       "image": "anubis/shared/thumb.jpg"
     },
     {
-      "id": "anubis",
+      "id": "anubis-b-smokes",
       "title": "B Smokes",
       "side": "T",
       "nadeType": "Smoke",
@@ -274,8 +274,8 @@
       "image": "anubis/shared/thumb.jpg"
     },
     {
-      "id": "anubis",
-      "title": "",
+      "id": "anubis-heaven-smoke",
+      "title": "Heaven Smoke",
       "side": "T",
       "nadeType": "Smoke",
       "description": "",
@@ -284,7 +284,7 @@
   ],
   "cache": [
     {
-      "id": "cache",
+      "id": "cache-z-smoke",
       "title": "Z Smoke",
       "side": "T",
       "nadeType": "Smoke",
@@ -292,7 +292,7 @@
       "image": "cache/shared/thumb.jpg"
     },
     {
-      "id": "cache-window-smoke-pos1",
+      "id": "cache-z-smoke-pos1",
       "title": "Insta Z Smoke 1",
       "side": "T",
       "nadeType": "Smoke",
@@ -305,7 +305,7 @@
       ]
     },
     {
-      "id": "cache-window-smoke-pos2",
+      "id": "cache-z-smoke-pos2",
       "title": "Insta Z Smoke 2",
       "side": "T",
       "nadeType": "Smoke",
@@ -318,7 +318,7 @@
       ]
     },
     {
-      "id": "cache-window-smoke-pos3",
+      "id": "cache-z-smoke-pos3",
       "title": "Insta Z Smoke 3",
       "side": "T",
       "nadeType": "Smoke",
@@ -331,7 +331,7 @@
       ]
     },
     {
-      "id": "cache-window-smoke-pos4",
+      "id": "cache-z-smoke-pos4",
       "title": "Insta Z Smoke 4",
       "side": "T",
       "nadeType": "Smoke",
@@ -344,7 +344,7 @@
       ]
     },
     {
-      "id": "cache-window-smoke-pos5",
+      "id": "cache-z-smoke-pos5",
       "title": "Insta Z Smoke 5",
       "side": "T",
       "nadeType": "Smoke",
@@ -357,7 +357,7 @@
       ]
     },
     {
-      "id": "cache",
+      "id": "cache-a-cross-smoke",
       "title": "A Cross Smoke",
       "side": "T",
       "nadeType": "Smoke",
@@ -365,7 +365,7 @@
       "image": "cache/shared/thumb.jpg"
     },
     {
-      "id": "cache",
+      "id": "cache-drop-smoke",
       "title": "Cat/Highway Drop Smoke",
       "side": "T",
       "nadeType": "Smoke",
