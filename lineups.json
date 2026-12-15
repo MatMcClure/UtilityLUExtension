@@ -379,6 +379,22 @@
       "nadeType": "Smoke",
       "description": "",
       "image": "cache/shared/thumb.jpg"
-    }    
+    },
+    {
+      "id": "cache-b-ct-smoke",
+      "title": "B CT Smoke",
+      "side": "T",
+      "nadeType": "Smoke",
+      "description": "",
+      "image": "cache/shared/thumb.jpg"
+    },
+    {
+      "id": "cache-b-heaven-smoke",
+      "title": "Heaven Smoke",
+      "side": "T",
+      "nadeType": "Smoke",
+      "description": "",
+      "image": "cache/shared/thumb.jpg"
+    }        
   ]
 }
