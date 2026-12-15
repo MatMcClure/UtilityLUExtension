@@ -262,7 +262,7 @@
       "title": "E Box Smoke",
       "side": "T",
       "nadeType": "Smoke",
-      "description": "",
+      "description": "Jumpthrow",
       "image": "anubis/shared/thumb.jpg"
     },
     {
@@ -270,7 +270,7 @@
       "title": "B Smokes",
       "side": "T",
       "nadeType": "Smoke",
-      "description": "",
+      "description": "Jumpthrow",
       "image": "anubis/shared/thumb.jpg"
     },
     {
@@ -278,7 +278,15 @@
       "title": "Heaven Smoke",
       "side": "T",
       "nadeType": "Smoke",
-      "description": "",
+      "description": "Jumpthrow",
+      "image": "anubis/shared/thumb.jpg"
+    },
+    {
+      "id": "anubis-house-smoke",
+      "title": "House Smoke",
+      "side": "T",
+      "nadeType": "Smoke",
+      "description": "Jumpthrow",
       "image": "anubis/shared/thumb.jpg"
     }
   ],
