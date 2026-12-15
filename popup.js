@@ -170,7 +170,7 @@ async function openZoom(src) {
           "box-shadow:0 10px 40px rgba(0,0,0,0.6);";
         overlay.appendChild(img);
 
-        // click anywhere to close image or video
+        // Click anywhere to close image or video
         overlay.addEventListener("click", () => overlay.remove());
         document.body.appendChild(overlay);
       },
@@ -230,7 +230,7 @@ async function openVideoOnPage(src) {
   }
 }
 
-// Esc: close the page image or video first before popup
+// Esc to close the page image or video first before popup
 document.addEventListener(
   "keydown",
   async (e) => {
